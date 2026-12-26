@@ -1,70 +1,75 @@
-# Hi there! I'm Nisitha Madhawa 👋 
-### Full Stack Developer | Software Engineering Enthusiast
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
+  <img src="assets/banner.svg" width="100%" alt="Hi there! I'm Nisitha Madhawa. Full Stack Developer, Software Engineering Enthusiast.">
+</picture>
 
-<div align="left">
-  <img src="https://komarev.com/ghpvc/?username=nisithamadhawa&label=Profile%20views&color=0e75b6&style=flat" alt="nisithamadhawa" />
-</div>
-
----
-
-### 💫 About Me:
-- 🎓 **BSc (Hons) in Information Technology** - SLIIT Sri Lanka.
-- 💻 **Full Stack Web Developer** with a passion for building scalable systems.
-- 🚀 Specialized in **Java (Hibernate, Spring Boot)**, **PHP (Laravel)**, and modern **JavaScript** frameworks like **React**.
-- 📫 Reach me at: **nisitha.dk@gmail.com**
-
----
-
-### 🛠 Languages and Tools:
-
-#### 🌐 Frontend & UI/UX
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<p>
+  <a href="https://www.linkedin.com/in/nisitha-bandara-b49695458/"><img src="assets/chips/linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="mailto:nisitha.dk@gmail.com"><img src="assets/chips/email.svg" height="36" alt="Email"></a>
+  <a href="https://www.facebook.com/nisitha.madhawa.bandara/"><img src="assets/chips/facebook.svg" height="36" alt="Facebook"></a>
+  <a href="https://www.instagram.com/mister_nish_/"><img src="assets/chips/instagram.svg" height="36" alt="Instagram"></a>
 </p>
 
-#### ⚙️ Backend & Frameworks
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+## About me
+
+I'm a **Full Stack Web Developer** with a passion for building scalable systems. I specialize in **Java** (Hibernate, Spring Boot), **PHP** (Laravel) and modern **JavaScript** frameworks like **React**.
+
+🎓 BSc (Hons) in Information Technology, SLIIT Sri Lanka<br>
+📫 nisitha.dk@gmail.com
+
+## GitHub stats
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nisithamadhawa/nisithamadhawa/output/city-phone.svg">
+  <img src="https://raw.githubusercontent.com/nisithamadhawa/nisithamadhawa/output/city.svg" width="100%" alt="My GitHub contributions drawn as a city at night. Each tower is a week and each lit window is one contribution.">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nisithamadhawa/nisithamadhawa/output/records-phone.svg">
+  <img src="https://raw.githubusercontent.com/nisithamadhawa/nisithamadhawa/output/records.svg" width="100%" alt="My contributions by year, current streak and busiest days.">
+</picture>
+
+## Languages and tools
+
+**Frontend and UI/UX**
+
+<p>
+  <img src="assets/chips/html5.svg" height="36" alt="HTML5">
+  <img src="assets/chips/css3.svg" height="36" alt="CSS3">
+  <img src="assets/chips/sass.svg" height="36" alt="Sass">
+  <img src="assets/chips/bootstrap.svg" height="36" alt="Bootstrap">
+  <img src="assets/chips/javascript.svg" height="36" alt="JavaScript">
+  <img src="assets/chips/react.svg" height="36" alt="React">
 </p>
 
-#### 📱 Mobile Development
-<p align="left">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+**Backend and frameworks**
+
+<p>
+  <img src="assets/chips/java.svg" height="36" alt="Java">
+  <img src="assets/chips/spring-boot.svg" height="36" alt="Spring Boot">
+  <img src="assets/chips/hibernate.svg" height="36" alt="Hibernate">
+  <img src="assets/chips/php.svg" height="36" alt="PHP">
+  <img src="assets/chips/laravel.svg" height="36" alt="Laravel">
+  <img src="assets/chips/nodejs.svg" height="36" alt="Node.js">
 </p>
 
-#### 💾 Databases & Infrastructure
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+**Mobile development**
+
+<p>
+  <img src="assets/chips/android.svg" height="36" alt="Android">
+  <img src="assets/chips/react-native.svg" height="36" alt="React Native">
 </p>
 
----
+**Databases and infrastructure**
 
-### 📊 GitHub Stats:
-<p align="left">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=nisithamadhawa&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="170" alt="nisithamadhawa GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nisithamadhawa&theme=tokyonight" height="170" alt="nisithamadhawa GitHub Streak" />
+<p>
+  <img src="assets/chips/mysql.svg" height="36" alt="MySQL">
+  <img src="assets/chips/mongodb.svg" height="36" alt="MongoDB">
+  <img src="assets/chips/oracle.svg" height="36" alt="Oracle">
+  <img src="assets/chips/firebase.svg" height="36" alt="Firebase">
+  <img src="assets/chips/docker.svg" height="36" alt="Docker">
 </p>
 
----
-
-### 🤝 Connect with me:
-<p align="left">
-  <a href="https://linkedin.com/in/nisithamadhawa" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.facebook.com/nisitha.madhawa.bandara/" target="blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://www.instagram.com/mister_nish_/" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=nisithamadhawa&label=Profile%20views&color=b87a00&style=flat-square" alt="Profile views">
 </p>

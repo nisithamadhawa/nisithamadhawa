@@ -1,0 +1,52 @@
+# Redraws the GitHub stats images and puts them on the "output" branch.
+# That branch always holds a single commit, so main keeps a clean history
+# and the refresh never adds to the contribution count.
+name: Refresh stats images
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: stats
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Draw images
+        run: |
+          mkdir -p dist
+          curl -sf "https://raw.githubusercontent.com/${{ github.repository }}/output/stats.json" -o dist/stats.json || rm -f dist/stats.json
+          node .github/scripts/build-stats.mjs dist
+
+      - name: Publish to the output branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "Nisitha Madhawa"
+          git config user.email "49790466+nisithamadhawa@users.noreply.github.com"
+          git add .
+          git commit -q -m "Refresh stats images"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" output
+
+      # GitHub turns off scheduled workflows after 60 quiet days; this restarts that clock.
+      - name: Keep the schedule on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/stats.yml/enable"
